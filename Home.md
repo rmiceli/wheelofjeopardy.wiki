@@ -2,6 +2,8 @@
 
 Download and install [Eclipse](http://www.eclipse.org/downloads/) and [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
+Also download Eclipse Gradle plugin by following the instructions [here](https://github.com/spring-projects/eclipse-integration-gradle/#installing-gradle-tooling-from-update-site).
+
 I'm building on OS X 10.11.6 and using the following version of Eclipse: Mars.2 Release (4.5.2) Build id: 20160218-0600. The JDK version I'm using is 1.8.0_91.
 
 Building on Windows or Linux should be mostly the same process, but I haven't tried it yet. Let me know if you run into any problems on these platforms, and I'll try it myself and see if I can assist.
